@@ -18,4 +18,12 @@
 |  |
 | ------- |
 | [0837-new-21-game](https://github.com/sarfraj009/LeetCode-/tree/master/0837-new-21-game) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/sarfraj009/LeetCode-/tree/master/0021-merge-two-sorted-lists) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/sarfraj009/LeetCode-/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
